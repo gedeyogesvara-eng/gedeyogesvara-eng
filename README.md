@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
+<!--
 ![halo](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExOTZscXltZXM1aG9iYTN2c3p2a2MyNXVlcXY2eWxjMmlwdXB1eHVzciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/jtDEDcqMjDVODssiEs/giphy.gif)
 
 #### Tech Stack & Tools:
@@ -46,6 +46,44 @@ Here are some ideas to get you started:
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/gedeyogesvara?stkn=MWxjN2J3OTR0cTZnZQ==">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+</p>
+-->
+<div align="center">
+
+<img src="./cards/wrapped-header.svg" alt="Yogesvara's GitHub Wrapped" width="100%" />
+
+<p>
+  <a href="https://www.linkedin.com/in/gede-yogi-yogesvara-dita-diasta-073987382">LinkedIn</a> ·
+  <a href="https://www.instagram.com/gedeyogesvara">Instagram</a> ·
+  <a href="mailto:gede.yogesvara@gmail.com">Email</a>
+</p>
+
+<img src="./cards/wrapped-stats.svg" alt="GitHub stats this year" width="100%" />
+
+</div>
+
+### Hi there, I am Gede Yogesvara 👋
+
+Informatics student at Telkom University Purwokerto, building full-stack and back-end projects. Open to internships & freelance.
+
+#### Tech Stack & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=go,cpp,ts,nextjs,tailwind,postgres,vscode,github" alt="Tech Stack" />
+</p>
+
+#### Let's Connect
+
+<p>
+  <a href="mailto:gede.yogesvara@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/gede-yogi-yogesvara-dita-diasta-073987382">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/gedeyogesvara">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
