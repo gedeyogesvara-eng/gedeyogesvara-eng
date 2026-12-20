@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="320" viewBox="0 0 840 320" role="img" aria-label="Yogesvara's 2026 GitHub Wrapped">
+<style>
+  .t{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+  .d1{animation-delay:.05s}.d2{animation-delay:.15s}.d3{animation-delay:.25s}.d4{animation-delay:.35s}.d5{animation-delay:.45s}.d6{animation-delay:.55s}
+  @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .spin{transform-origin:center;transform-box:fill-box;animation:spin 6s ease-in-out infinite}
+  @keyframes spin{0%,100%{transform:rotate(0) scale(1)}50%{transform:rotate(90deg) scale(1.15)}}
+</style>
+<rect width="840" height="320" rx="24" fill="#0E0E11"/>
+<rect x="32" y="24" width="148" height="4" rx="2" fill="#FFFFFF"/><rect x="188" y="24" width="148" height="4" rx="2" fill="#3F3F46"/><rect x="344" y="24" width="148" height="4" rx="2" fill="#3F3F46"/><rect x="500" y="24" width="148" height="4" rx="2" fill="#3F3F46"/><rect x="656" y="24" width="148" height="4" rx="2" fill="#3F3F46"/>
+<g class="t d1"><text x="36" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#D7F94A">GITHUB WRAPPED · @GEDEYOGESVARA-ENG</text></g>
+<g class="t d2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="900" font-size="66" letter-spacing="-2">
+  <text x="32" y="140" fill="#FFFFFF">Yogesvara’s</text>
+  <text x="32" y="206" fill="#D7F94A">2026</text>
+  <text x="32" y="272" fill="#FFFFFF">Wrapped</text>
+</g>
+<g class="t d3"><text x="36" y="300" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#A1A1AA">Full Stack &amp; Back-end Developer · Telkom University Purwokerto</text></g>
+<g class="t d4">
+  <circle cx="690" cy="128" r="84" fill="#D7F94A"/>
+  <rect x="560" y="150" width="96" height="96" rx="14" fill="#2F2BFF" transform="rotate(-14 608 198)"/>
+  <path d="M700 300 L700 220 A80 80 0 0 1 780 300 Z" fill="#FF7AB8" transform="rotate(-90 740 260)"/>
+  <g class="spin"><path d="M756 192 C758.64 211.36 758.64 211.36 778 214 C758.64 216.64 758.64 216.64 756 236 C753.36 216.64 753.36 216.64 734 214 C753.36 211.36 753.36 211.36 756 192Z" fill="#FFFFFF"/></g>
+</g>
+</svg>
