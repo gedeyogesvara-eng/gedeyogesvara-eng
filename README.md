@@ -1,6 +1,7 @@
+<!--
 ## Hi there, I am Gede Yogesvara👋
 
-<!--
+
 **gedeyogesvara-eng/gedeyogesvara-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -71,7 +72,7 @@ Informatics student at Telkom University Purwokerto, building full-stack and bac
 #### Tech Stack & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=go,cpp,ts,nextjs,tailwind,postgres,vscode,github" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=go,cpp,js,ts,nextjs,tailwind,postgres,vscode,github,html,css,linux" alt="Tech Stack" />
 </p>
 
 #### Let's Connect
