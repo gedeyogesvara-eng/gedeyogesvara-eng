@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="668" viewBox="0 0 840 668" role="img" aria-label="GitHub stats for 2026: 185 contributions, longest streak 9 days">
+<style>
+  .t{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+  .d1{animation-delay:.05s}.d2{animation-delay:.15s}.d3{animation-delay:.25s}.d4{animation-delay:.35s}.d5{animation-delay:.45s}.d6{animation-delay:.55s}
+  @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .spin{transform-origin:center;transform-box:fill-box;animation:spin 6s ease-in-out infinite}
+  @keyframes spin{0%,100%{transform:rotate(0) scale(1)}50%{transform:rotate(90deg) scale(1.15)}}
+</style>
+<rect width="840" height="668" rx="24" fill="#0E0E11"/>
+<g class="t d1">
+<rect x="20" y="20" width="500" height="210" rx="20" fill="#D7F94A"/>
+<text x="44" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#111111">CONTRIBUTIONS</text>
+<text x="42" y="128" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="80" font-weight="900" letter-spacing="-3" fill="#111111">185</text>
+<rect x="46" y="192" width="26" height="4" rx="4" fill="#A8C22F"/>
+<text x="59" y="214" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#111111" opacity=".6">J</text><rect x="82" y="192" width="26" height="4" rx="4" fill="#A8C22F"/>
+<text x="95" y="214" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#111111" opacity=".6">F</text><rect x="118" y="190" width="26" height="6" rx="4" fill="#A8C22F"/>
+<text x="131" y="214" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#111111" opacity=".6">M</text><rect x="154" y="192" width="26" height="4" rx="4" fill="#A8C22F"/>
+<text x="167" y="214" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#111111" opacity=".6">A</text><rect x="190" y="189.84848484848484" width="26" height="6.151515151515151" rx="4" fill="#A8C22F"/>
+<text x="203" y="214" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#111111" opacity=".6">M</text><rect x="226" y="189.84848484848484" width="26" height="6.151515151515151" rx="4" fill="#A8C22F"/>
+<text x="239" y="214" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#111111" opacity=".6">J</text><rect x="262" y="192" width="26" height="4" rx="4" fill="#A8C22F"/>
+<text x="275" y="214" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#111111" opacity=".6">J</text><rect x="298" y="192" width="26" height="4" rx="4" fill="#A8C22F"/>
+<text x="311" y="214" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#111111" opacity=".6">A</text><rect x="334" y="188.96969696969697" width="26" height="7.03030303030303" rx="4" fill="#A8C22F"/>
+<text x="347" y="214" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#111111" opacity=".6">S</text><rect x="370" y="138" width="26" height="58" rx="4" fill="#111111"/>
+<text x="383" y="214" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#111111" opacity=".6">O</text><rect x="406" y="153.8181818181818" width="26" height="42.18181818181818" rx="4" fill="#A8C22F"/>
+<text x="419" y="214" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#111111" opacity=".6">N</text><rect x="442" y="154.6969696969697" width="26" height="41.303030303030305" rx="4" fill="#A8C22F"/>
+<text x="455" y="214" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#111111" opacity=".6">D</text>
+</g>
+<g class="t d2">
+<rect x="536" y="20" width="284" height="210" rx="20" fill="#FF7AB8"/>
+<text x="560" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#111111">LONGEST STREAK</text>
+<text x="558" y="142" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="88" font-weight="900" letter-spacing="-3" fill="#111111">9</text>
+<text x="560" y="174" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#111111">days in a row</text>
+<text x="560" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#5A1F3D">CURRENT STREAK: 4 DAYS</text>
+</g>
+<g class="t d3">
+<rect x="20" y="246" width="256" height="180" rx="20" fill="#C9B8FF"/>
+<text x="42" y="278" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#111111">BEST MONTH</text>
+<text x="40" y="364" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="51" font-weight="900" letter-spacing="-2" fill="#111111">October</text>
+<text x="42" y="404" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#111111">66 CONTRIBUTIONS</text>
+
+</g>
+<g class="t d4">
+<rect x="292" y="246" width="256" height="180" rx="20" fill="#FF6B2C"/>
+<text x="314" y="278" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#111111">BEST DAY</text>
+<text x="312" y="364" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="70" font-weight="900" letter-spacing="-2" fill="#111111">Mon</text>
+<text x="314" y="404" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#111111">35 CONTRIBUTIONS</text>
+
+</g>
+<g class="t d5">
+<rect x="564" y="246" width="256" height="180" rx="20" fill="#2F2BFF"/>
+<text x="586" y="278" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">STARS</text>
+<text x="584" y="364" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="70" font-weight="900" letter-spacing="-2" fill="#FFFFFF">0</text>
+<text x="586" y="404" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">ACROSS 14 PUBLIC REPOS</text>
+<g class="spin"><path d="M786 266 C787.92 280.08 787.92 280.08 802 282 C787.92 283.92 787.92 283.92 786 298 C784.08 283.92 784.08 283.92 770 282 C784.08 280.08 784.08 280.08 786 266Z" fill="#FFFFFF"/></g>
+</g>
+<g class="t d6">
+<rect x="20" y="442" width="800" height="206" rx="20" fill="#1A1A1F"/>
+<text x="44" y="476" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#D7F94A">TOP LANGUAGES</text>
+<text x="44" y="526" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="-1" fill="#FFFFFF">Mostly writing</text>
+<clipPath id="lb"><rect x="44" y="550" width="752" height="18" rx="9"/></clipPath>
+<g clip-path="url(#lb)"><rect x="44" y="550" width="576.7869842741203" height="18" fill="#00B4AB"/><rect x="620.7869842741203" y="550" width="100.30529873254733" height="18" fill="#f34b7d"/><rect x="721.0922830066677" y="550" width="41.37144660343256" height="18" fill="#00ADD8"/><rect x="762.4637296101002" y="550" width="18.610132577491832" height="18" fill="#3178c6"/><rect x="781.0738621875921" y="550" width="14.926137812407989" height="18" fill="#3572A5"/></g><circle cx="50" cy="600" r="6" fill="#00B4AB"/>
+<text x="62" y="605" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Dart</text>
+<text x="62" y="623" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#A1A1AA">74.3%</text><circle cx="200.4" cy="600" r="6" fill="#f34b7d"/>
+<text x="212.4" y="605" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">C++</text>
+<text x="212.4" y="623" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#A1A1AA">12.9%</text><circle cx="350.8" cy="600" r="6" fill="#00ADD8"/>
+<text x="362.8" y="605" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Go</text>
+<text x="362.8" y="623" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#A1A1AA">5.3%</text><circle cx="501.20000000000005" cy="600" r="6" fill="#3178c6"/>
+<text x="513.2" y="605" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">TypeScript</text>
+<text x="513.2" y="623" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#A1A1AA">2.4%</text><circle cx="651.6" cy="600" r="6" fill="#3572A5"/>
+<text x="663.6" y="605" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Python</text>
+<text x="663.6" y="623" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#A1A1AA">1.9%</text>
+<text x="796" y="526" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="-1" fill="#00B4AB">Dart</text>
+</g>
+</svg>
