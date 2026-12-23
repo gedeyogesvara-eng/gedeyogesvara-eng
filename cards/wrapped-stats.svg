@@ -30,7 +30,7 @@
 <text x="560" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#111111">LONGEST STREAK</text>
 <text x="558" y="142" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="88" font-weight="900" letter-spacing="-3" fill="#111111">9</text>
 <text x="560" y="174" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#111111">days in a row</text>
-<text x="560" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#5A1F3D">CURRENT STREAK: 5 DAYS</text>
+<text x="560" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#5A1F3D">CURRENT STREAK: 0 DAYS</text>
 </g>
 <g class="t d3">
 <rect x="20" y="246" width="256" height="180" rx="20" fill="#C9B8FF"/>
